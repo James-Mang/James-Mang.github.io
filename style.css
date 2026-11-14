@@ -168,3 +168,28 @@ html[data-theme="modern"] .nav{-webkit-backdrop-filter:none;backdrop-filter:none
 .metric-grid li{box-shadow:none}
 html[data-theme="modern"] .item{box-shadow:none;border:1px solid #dfe3f0}
 .fig{box-shadow:none}
+
+/* publications section: numbers tiles + Jerry-style paper lists */
+.education{padding-bottom:48px}
+.pubs{padding:72px 0 88px}
+.pubs .metrics{margin-top:32px;padding-top:0;border-top:0}
+.pub-sub{margin:52px 0 14px;font:800 22px/1.25 var(--head)}
+.pub-list{margin:0;padding-left:1.8em}
+.pub-list li{padding:9px 0 9px .3em;color:var(--muted);line-height:1.6;font-size:16px}
+.pub-list li::marker{color:var(--link);font-weight:700}
+.pub-list strong{color:var(--ink)}
+.pub-list a{color:var(--link);font-weight:600;text-decoration:none}
+.pub-list a:hover{text-decoration:underline}
+.pub-note{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.pub-links{margin:36px 0 0;font-size:15px;color:var(--muted)}
+@media(max-width:760px){.pubs{padding:56px 0 64px}.pub-list li{font-size:15px}.pub-sub{font-size:20px;margin-top:40px}}
+
+.pubs .pub-links{margin:18px 0 0}
+.pubs .pub-links+.pub-sub{margin-top:36px}
+
+/* make my name stand out in paper lists */
+.pub-list strong{font-weight:800;color:#0b0d1a}
+
+/* footer last-updated line */
+.updated{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:13px;letter-spacing:.04em;color:#98a0c4}
+footer .updated{max-width:var(--maxw)}
